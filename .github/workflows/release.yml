@@ -18,7 +18,7 @@ jobs:
           Copy-Item target/release/summanus.exe dist/
           Copy-Item config.example.env, README.md, LICENSE dist/
           Compress-Archive dist/* "summanus-${{ github.ref_name }}-windows-x64.zip"
-      - uses: softprops/action-gh-release@v2
+      - uses: softprops/action-gh-release@v3
         with:
           files: summanus-*.zip
           generate_release_notes: true
